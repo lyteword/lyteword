@@ -1,30 +1,56 @@
 [submodule "content/bible/kjv"]
 	path = content/bible/kjv
 	url = https://github.com/lyteword/kjv.git
+	branch = yaml-updates
 [submodule "content/bible/bsb"]
 	path = content/bible/bsb
 	url = https://github.com/lyteword/bsb.git
+	branch = yaml-updates
 [submodule "content/bible/web"]
 	path = content/bible/web
 	url = https://github.com/lyteword/web.git
+	branch = yaml-updates
 [submodule "content/bible/bbe"]
 	path = content/bible/bbe
 	url = https://github.com/lyteword/bbe.git
+	branch = yaml-updates
 [submodule "content/bible/asv"]
 	path = content/bible/asv
 	url = https://github.com/lyteword/asv.git
+	branch = yaml-updates
 [submodule "content/bible/rv"]
 	path = content/bible/rv
 	url = https://github.com/lyteword/rv.git
+	branch = yaml-updates
 [submodule "content/bible/ylt"]
 	path = content/bible/ylt
 	url = https://github.com/lyteword/ylt.git
+	branch = yaml-updates
 [submodule "content/commentaries/mhenry-complete"]
 	path = content/commentaries/mhenry-complete
 	url = https://github.com/lyteword/mhenry-complete.git
+	branch = yaml-update
 [submodule "content/commentaries/mhenry-concise"]
 	path = content/commentaries/mhenry-concise
 	url = https://github.com/lyteword/mhenry-concise.git
+	branch = yaml-updates
 [submodule "content/commentaries/chspurgeon-tod"]
 	path = content/commentaries/chspurgeon-tod
 	url = https://github.com/lyteword/chspurgeon-tod.git
+	branch = yaml-updates
+[submodule "content/sermons/chspurgeon-sermons"]
+	path = content/sermons/chspurgeon-sermons
+	url = https://github.com/lyteword/chspurgeon-sermons.git
+	branch = yaml-updates
+[submodule "content/devotionals/chspurgeon-mae"]
+	path = content/devotionals/chspurgeon-mae
+	url = https://github.com/lyteword/chspurgeon-mae.git
+	branch = yaml-updates
+[submodule "content/devotionals/chspurgeon-fcb"]
+	path = content/devotionals/chspurgeon-fcb
+	url = https://github.com/lyteword/chspurgeon-fcb.git
+	branch = yaml-updates
+[submodule "content/reading-plans"]
+	path = content/reading-plans
+	url = https://github.com/lyteword/reading-plans.git
+	branch = yaml-updates
