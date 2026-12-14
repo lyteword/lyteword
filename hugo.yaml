@@ -1,7 +1,7 @@
 baseURL: "https://www.lyteword.com/"
 locale: en-us
 title: "LyteWord"
-copyright: "© 2026. Website design and branding of lyteword.com copyrighted by KyroLyte. We provide access to materials released under the Creative Commons CC0 1.0 Universal License. Developed by KyroLyte."
+copyright: "© 2026 Dylan Hernandez. The LyteWord branding and logo are copyrighted by Dylan Hernandez. All other content on this site is dedicated to the Public Domain under the Creative Commons CC0 1.0 Universal License. Powered by the [Lytemint](https://github.com/dylanhernandez/lytemint) theme, licensed under the MIT License."
 enableRobotsTXT: true
 
 disableKinds:
@@ -43,6 +43,7 @@ params:
   footerNote: "A free, open-source digital archive of remastered Bible texts, commentaries, sermons, devotionals, and Christian writings."
 
   lytemint:
+    secondary-footer-nav: "collections"
     logo:
       src: "images/logo.webp"
       alt: "LyteWord"
