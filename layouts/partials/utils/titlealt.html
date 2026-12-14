@@ -1,7 +1,0 @@
-{{- $title := "" }}
-
-{{ if and .IsPage .File }}
-  {{ $title = .File.BaseFileName | humanize | title }}
-{{ end }}
-
-{{ return $title -}}

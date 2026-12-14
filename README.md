@@ -6,6 +6,6 @@ LyteWord is a website dedicated to presenting a curated collection of writings f
 
 - Collection of classic theological writings and scholarly works
 - Simple, clean, and easy-to-read layout
-- Light and dark mode support for comfortable reading
+- High-contrast archival paper layout powered by the Lytemint Hugo theme for comfortable reading
 - Built using [Hugo](https://gohugo.io), a fast static site generator
 

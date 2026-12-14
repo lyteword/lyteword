@@ -1,5 +1,7 @@
 module github.com/lyteword/lyteword
 
-go 1.23.10
+go 1.24
 
-require github.com/imfing/hextra v0.12.1 // indirect
+require (
+	github.com/dylanhernandez/lytemint v0.1.0 // indirect
+)
