@@ -54,3 +54,7 @@
 	path = content/reading-plans
 	url = https://github.com/lyteword/reading-plans.git
 	branch = yaml-updates
+[submodule "content/sermons/gwhitefield-sermons"]
+	path = content/sermons/gwhitefield-sermons
+	url = https://github.com/lyteword/gwhitefield-sermons.git
+	branch = main
