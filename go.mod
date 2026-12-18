@@ -2,4 +2,4 @@ module github.com/lyteword/lyteword
 
 go 1.24
 
-require github.com/dylanhernandez/lytemint v0.1.1 // indirect
+require github.com/dylanhernandez/lytemint v0.1.2 // indirect
