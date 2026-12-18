@@ -58,3 +58,7 @@
 	path = content/sermons/gwhitefield-sermons
 	url = https://github.com/lyteword/gwhitefield-sermons.git
 	branch = main
+[submodule "content/commentaries/jfb-commentary"]
+	path = content/commentaries/jfb-commentary
+	url = https://github.com/lyteword/jfb-commentary.git
+	branch = main
