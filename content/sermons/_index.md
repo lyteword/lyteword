@@ -6,4 +6,4 @@ weight: 3
 meta: "Collection 03 · Preaching"
 ---
 
-Explore timeless sermons preached across generations, remastered into clean, accessible editions for study, encouragement, and reflection.
+Read historic evangelical preaching preserved and remastered into clean, accessible editions for study, encouragement, and theological reflection. Currently featured are the complete 63-volume **Sermons of Charles H. Spurgeon** (over 3,500 messages from the *New Park Street Pulpit* and *Metropolitan Tabernacle Pulpit*) alongside 59 Great Awakening messages in the **Sermons of George Whitefield**.
